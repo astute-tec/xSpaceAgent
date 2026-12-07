@@ -200,7 +200,7 @@ esp_err_t queue_init(void)
     if (!s_fs_lock || !s_flush_lock || !s_http_lock) return ESP_ERR_NO_MEM;
     esp_vfs_fat_mount_config_t cfg = {
         .max_files = 4,
-        .format_if_mount_failed = false,
+        .format_if_mount_failed = true,
         .allocation_unit_size = 8192,
     };
     esp_err_t e = esp_vfs_fat_spiflash_mount_rw_wl(MOUNT, "storage", &cfg, &s_wlh);
