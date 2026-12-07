@@ -1,0 +1,5 @@
+dependencies:
+  idf: ">=5.5.0"
+  espressif/esp_codec_dev: "~1.6.2"
+  espressif/cjson: "^1.7.19"
+  espressif/esp-sr: "==2.4.7"
